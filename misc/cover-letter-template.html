@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body {
+    font-size: 13pt;
+    line-height: 1.6;
+    margin: 15mm;
+  }
+  .date {
+    text-align: right;
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+  .addressee {
+    font-size: 13pt;
+    margin-bottom: 40px;
+  }
+  .sender-name {
+    font-size: 13pt;
+  }
+  .sender {
+    text-align: right;
+    margin-bottom: 40px;
+  }
+  .sender-name {
+    font-size: 13pt;
+  }
+  .body {
+    margin-bottom: 30px;
+    text-indent: 0;
+  }
+  .note-title {
+    text-align: center;
+    font-size: 13pt;
+    margin: 20px 0;
+  }
+  .enclosures {
+    margin-left: 50px;
+    margin-bottom: 40px;
+  }
+  .enclosures ul, .enclosures ol {
+    margin: 0;
+    padding-left: 40px;
+  }
+  .enclosures li {
+    margin-bottom: 8px; /* 項目間の行間を調整 */
+  }
+  .remark {
+    margin-top: 15px;
+  }
+  .closing {
+    text-align: right;
+    margin-top: 20px;
+  }
+</style>
+</head>
+<body>
+
+<div class="date">{date}</div>
+
+<div class="addressee">{宛先} 御中</div>
+
+<div class="sender">
+  鹿児島県霧島市福山町福山6035番2<br>
+  <span class="sender-name">ハートむせん合同会社<br>
+  愛甲　剛広</span>
+</div>
+
+<div class="body">
+  拝啓 時下益々のご清祥のことお慶び申し上げます。下記の通り、書類を送付いたします。ご査収のほどよろしくお願い致します。
+</div>
+
+<div class="note-title">記</div>
+
+<div class="enclosures">
+  {送付物}
+</div>
+
+<div class="remark">
+  {備考}
+</div>
+
+<div class="closing">敬具</div>
+
+</body>
+</html>
